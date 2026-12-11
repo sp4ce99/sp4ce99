@@ -5,3 +5,5 @@ Hello, **everyone!**
 * 💾 [saveIN](https://addons.mozilla.org/en-US/firefox/addon/savein/) a **Mozilla Firefox** add-on
 * 🕹 [My STEAM profile](https://steamcommunity.com/profiles/76561197987715119)
 * 🦊 Restore [the old Firefox tabs style](https://github.com/sp4ce99/classic-tabs-firefox)
+
+You can contact me at **hello(at)sp4ce.dev**
