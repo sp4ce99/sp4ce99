@@ -5,4 +5,4 @@ Hello, **everyone!**
 * 🦊 Restore [the old Firefox tabs style](https://github.com/sp4ce99/classic-tabs-firefox)
 * 🕹 [My STEAM profile](https://steamcommunity.com/profiles/76561197987715119)
 
-You can reach me at hello@sp4ce.dev
+You can reach me at hello@sp4ce.me
